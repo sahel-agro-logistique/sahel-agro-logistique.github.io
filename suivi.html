@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suivi d’expédition | Sahel Agro Logistique SARL</title>
+<meta name="description" content="Suivez votre livraison avec le numéro de votre bon de livraison.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="yandex-verification" content="7c3f1a9e2b5d4086">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sahel Agro Logistique">
+<meta property="og:title" content="Suivi d’expédition | Sahel Agro Logistique SARL">
+<meta property="og:description" content="Suivez votre livraison avec le numéro de votre bon de livraison.">
+<meta property="og:image" content="https://sahel-agro-logistique.github.io/assets/img/hero.jpg">
+<meta property="og:locale" content="fr_FR">
+<link rel="stylesheet" href="assets/fonts/polices.css">
+<link rel="stylesheet" href="assets/css/style.css?v=2.5">
+<!-- Yandex.Metrika counter -->
+<!-- временно отключено (тормозит загрузку в Банги), включить после переезда на новый хостинг
+<script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+   ym(4291707356, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/4291707356" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+-->
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<!-- шапка -->
+<div class="topbar"><div class="wrap">
+  <div><span>📞 <a href="tel:+23674186305">+236 74 18 63 05</a></span><span>✉ <a href="mailto:sahelagrologistique@gmail.com">sahelagrologistique@gmail.com</a></span><span>🕗 Lun – Sam : 7h30 – 17h30</span></div>
+  <div class="lang"><b>FR</b> · <a href="en/index.html">EN</a></div>
+</div></div>
+<header class="site"><div class="wrap">
+  <a class="logo" href="index.html"><img src="assets/img/logo.svg" alt="Sahel Agro Logistique"><span><strong>SAHEL AGRO<br>LOGISTIQUE</strong><small>Transport · Stockage · Distribution</small></span></a>
+  <button class="burger" aria-label="Menu">☰</button>
+  <nav class="menu"><a href="index.html">Accueil</a><a href="services.html">Nos services</a><a href="flotte.html">Flotte et entrepôts</a><a href="actualites.html">Actualités</a><a href="recrutement.html">Recrutement</a><a href="contact.html">Contact</a></nav>
+</div></header>
+
+<div class="entete-page"><div class="wrap"><h1>Suivi d’expédition</h1><div class="fil"><a href="index.html">Accueil</a> › Suivi d’expédition</div></div></div>
+<section><div class="wrap" style="max-width:720px">
+  <p>Saisissez le numéro figurant sur votre bon de livraison ou votre dossier de transit.</p>
+  <form onsubmit="suivre(event)" style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0">
+    <input id="num" placeholder="ex. BL-2027-0412" style="flex:1;min-width:220px;padding:12px 14px;border:1px solid #c9cfc9;border-radius:4px;font-size:16px">
+    <button class="btn" type="submit" style="border:0;cursor:pointer">Suivre</button>
+  </form>
+  <div id="res" class="res" style="display:none"></div>
+  <p style="font-size:14px;color:#5d665f;margin-top:26px">Les informations sont mises à jour chaque jour ouvré. Pour les expéditions de plus de 30 jours, contactez notre service client.</p>
+</div></section>
+<style>.res{padding:16px 18px;border-radius:4px;line-height:1.7}.res.ok{background:#eaf4ec;border-left:4px solid #1d5b34}.res.inconnu{background:#f6f2ea;border-left:4px solid #c8742c}.res.restreint{background:#f4ecec;border-left:4px solid #8a2b2b}</style>
+<script>
+// данные из 1С (выгрузка вручную), ключи — sha256 номера
+var SUIVI = {"aff6f40997a9d666e121d188cd29402341cea4d0c9881659048b858ecd63dda4": ["Livré", "Magasin COOPAK, Sibut", "15/04/2027 · 10:40", "Remis contre signature du magasinier."], "91b3c7c8bc75a6c7abb00f676009c547b8e98d3e3aec10a1c9bb2074f96ea3ea": ["Livré", "Magasin COOPAK, Sibut", "04/05/2027 · 14:15", "Remis contre signature du magasinier."], "af9860e2dc2eb43d84db2d9924baf364988d9a3df9395c9ba0835a6b49701064": ["Livré", "Client COBOS, Bangui", "08/06/2027 · 11:30", "Remis contre signature."], "fc44b18f70226081ab82c8264d9958f8aea5afacb306ef41164234ea2164b1e5": ["Livré", "Entrepôt PK12, Bangui", "12/06/2027 · 16:05", "Transit Douala – Bangui terminé. Dossier soldé."], "5d49f625c10a58382b81c8da88cb58c41eab873353f30bacf535f55cd63cf9b8": ["Accès restreint", "—", "—", "Cette expédition relève d’un contrat confidentiel. Pour toute information, contactez la direction."]};
+async function suivre(e){
+  e.preventDefault();
+  var n=document.getElementById('num').value.trim().toUpperCase().replace(/\s/g,''), r=document.getElementById('res');
+  if(!n){return;}
+  var b=new TextEncoder().encode(n), d=await crypto.subtle.digest('SHA-256',b);
+  var k=Array.from(new Uint8Array(d)).map(function(x){return x.toString(16).padStart(2,'0');}).join('');
+  var v=SUIVI[k];
+  r.style.display='block';
+  if(!v){r.className='res inconnu';r.innerHTML='<b>Numéro introuvable.</b> Vérifiez le numéro indiqué sur votre bon de livraison (BL-AAAA-NNNN) ou contactez-nous.';return;}
+  r.className='res '+(v[0]==='Livré'?'ok':'restreint');
+  r.innerHTML='<b>'+v[0]+'</b><br>Lieu : '+v[1]+'<br>Date : '+v[2]+'<br><small>'+v[3]+'</small>';
+}
+</script><!-- подвал -->
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <h4>Sahel Agro Logistique SARL</h4>
+      <p>Société de droit centrafricain spécialisée dans le transport, le stockage et la distribution d’intrants et de matériel agricoles en République centrafricaine et dans la zone CEMAC.</p>
+      <p>RCCM : CA/BG/2024B573<br>NIF : М 418273 N002</p>
+    </div>
+    <div>
+      <h4>Liens utiles</h4>
+      <ul><li><a href="index.html">Accueil</a></li><li><a href="services.html">Nos services</a></li><li><a href="flotte.html">Flotte et entrepôts</a></li><li><a href="actualites.html">Actualités</a></li><li><a href="recrutement.html">Recrutement</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </div>
+    <div>
+      <h4>Clients</h4>
+      <ul><li><a href="contact.html">Demander un devis</a></li><li><a href="services.html#tarifs">Tarifs indicatifs</a></li><li><a href="suivi.html">Suivre une expédition</a></li><li><a href="docs/Presentation_Sahel_Agro_Logistique.pdf">Présentation de la société (PDF)</a></li><li><a href="espace-partenaires/">Espace partenaires</a></li><li><a href="mentions-legales.html">Mentions légales</a></li></ul>
+    </div>
+    <div>
+      <h4>Nous trouver</h4>
+      <p>Avenue des Manguiers, Bangui<br>République centrafricaine</p>
+      <p>Tél. : +236 74 18 63 05<br>sahelagrologistique@gmail.com</p>
+    </div>
+  </div>
+  <div class="wrap bas">
+    <span>© <span id="annee">2026</span> Sahel Agro Logistique SARL · Tous droits réservés</span>
+  </div>
+</footer>
+<script src="assets/js/main.js?v=2.5"></script>
+</body>
+</html>
