@@ -20,7 +20,7 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; /* шрифт как на старом сайте */
+  font-family: "Open Sans", "Segoe UI", Arial, sans-serif; /* шрифты локально: Open Sans + Montserrat */
   color: var(--encre);
   background: #fff;
   line-height: 1.6;
@@ -147,3 +147,7 @@ footer.site li { margin-bottom: 8px; }
   .chiffres .wrap { grid-template-columns: 1fr 1fr; }
   .btn.ligne { margin: 12px 0 0; }
 }
+
+/* заголовки */
+h1,h2,h3,h4,.logo strong,nav.menu a,.btn,.chiffres b{font-family:"Montserrat","Segoe UI",Arial,sans-serif}
+h1{letter-spacing:-.5px}
