@@ -32,18 +32,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var g = document.getElementById('annee');
   if (g) { g.textContent = new Date().getFullYear(); }
 
-  // Форма обратной связи: отправка отключена, письма шли в спам
-  var f = document.querySelector('form.contact');
-  if (f) {
-    f.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var r = document.getElementById('retour');
-      r.textContent = 'Merci, votre message a bien été pris en compte. Notre équipe vous répondra sous 48 heures.';
-      r.className = 'message erreur';
-      r.style.background = '#eaf4ec'; r.style.color = '#1d5b34'; r.style.borderColor = '#bcdcc4';
-      f.reset();
-    });
-  }
+  // Форма обратной связи: отправка через formsubmit (28.06), письма идут на ящик Proton
 });
 
 // Яндекс.Карты: виджет на странице контактов (27.06)

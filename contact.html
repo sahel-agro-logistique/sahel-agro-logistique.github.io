@@ -44,14 +44,17 @@
 <section><div class="wrap grille2" style="align-items:start">
   <div>
     <div class="titre" style="text-align:left;margin-bottom:22px"><span class="sur">Écrivez-nous</span><h2>Demande de devis</h2></div>
-    <form class="contact">
-      <input type="text" placeholder="Nom et prénom" required>
-      <input type="text" placeholder="Organisation / société">
-      <input type="email" placeholder="Adresse e-mail" required>
-      <select><option>Objet de la demande</option><option>Transport routier</option><option>Fret aérien</option><option>Stockage</option><option>Autre</option></select>
-      <textarea rows="5" placeholder="Votre message"></textarea>
+    <form class="contact" action="https://formsubmit.co/contactsahel-agro.in.d4tfw@passmail.net" method="POST">
+      <input type="hidden" name="_subject" value="Demande de devis – site Sahel Agro Logistique">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://sahel-agro-logistique.github.io/merci.html">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <input type="text" name="nom" placeholder="Nom et prénom" required>
+      <input type="text" name="organisation" placeholder="Organisation / société">
+      <input type="email" name="email" placeholder="Adresse e-mail" required>
+      <select name="objet"><option>Objet de la demande</option><option>Transport routier</option><option>Fret aérien</option><option>Stockage</option><option>Autre</option></select>
+      <textarea name="message" rows="5" placeholder="Votre message"></textarea>
       <button class="btn" type="submit">Envoyer</button>
-      <div id="retour" class="message"></div>
     </form>
   </div>
   <div class="infos">
