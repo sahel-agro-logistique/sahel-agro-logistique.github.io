@@ -9,3 +9,5 @@ Disallow: /espace-partenaires/
 Disallow: /base-ouaka.html
 Disallow: /archives-vols/
 Clean-param: utm_source&utm_medium&utm_campaign
+
+Sitemap: https://sahel-agro-logistique.github.io/sitemap.xml
