@@ -151,3 +151,6 @@ footer.site li { margin-bottom: 8px; }
 /* заголовки */
 h1,h2,h3,h4,.logo strong,nav.menu a,.btn,.chiffres b{font-family:"Montserrat","Segoe UI",Arial,sans-serif}
 h1{letter-spacing:-.5px}
+/* анимации из шаблона */
+.anim{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.anim.vu{opacity:1;transform:none}
