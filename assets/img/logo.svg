@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><!-- логотип SAL -->
+<circle cx="32" cy="32" r="31" fill="#1d5b34"/>
+<circle cx="32" cy="27" r="11" fill="#e8b03b"/>
+<path d="M6 40 Q32 30 58 40 L58 46 Q32 36 6 46Z" fill="#c8742c"/>
+<path d="M9 48 Q32 39 55 48 L54 52 Q32 44 10 52Z" fill="#c8742c" opacity=".8"/>
+<path d="M14 55 Q32 48 50 55" stroke="#c8742c" stroke-width="3" fill="none" opacity=".6"/>
+</svg>

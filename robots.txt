@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /espace-partenaires/
+Disallow: /archives-vols/
+
+# старые выгрузки не индексировать
+User-agent: Yandex
+Disallow: /espace-partenaires/
+Disallow: /archives-vols/
+Clean-param: utm_source&utm_medium&utm_campaign

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espace partenaires | Sahel Agro Logistique SARL</title>
+<meta name="description" content="Accès réservé aux partenaires.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="yandex-verification" content="7c3f1a9e2b5d4086">
+<link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sahel Agro Logistique">
+<meta property="og:title" content="Espace partenaires | Sahel Agro Logistique SARL">
+<meta property="og:description" content="Accès réservé aux partenaires.">
+<meta property="og:image" content="https://sahel-agro-logistique.github.io/assets/img/hero.jpg">
+<meta property="og:locale" content="fr_FR">
+<link rel="stylesheet" href="../assets/css/style.css?v=2.3">
+<!-- Yandex.Metrika counter -->
+<!-- временно отключено (тормозит загрузку в Банги), включить после переезда на новый хостинг
+<script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+   ym(4291707356, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/4291707356" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+-->
+<!-- /Yandex.Metrika counter -->
+<script>
+// Вход для партнёров. Проверка идёт на внутреннем сервере (см. nastroiki.api), отсюда не работает без VPN.
+// учётные записи — как на рабочих ПК (D.Volkov и т. д.)
+var JETON_CONNEXION = 'REMPLACER_PAR_URL_JETON_CONNEXION';
+document.addEventListener('DOMContentLoaded', function () {
+  var f = document.getElementById('form-connexion');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    // фиксируем попытку входа (без логина и пароля)
+    if (JETON_CONNEXION.indexOf('REMPLACER') !== 0) { var i = new Image(1,1); i.src = JETON_CONNEXION; }
+    var m = document.getElementById('msg');
+    m.className = 'message erreur';
+    m.innerHTML = 'Connexion impossible : le serveur de suivi <code>10.8.0.14</code> ne répond pas (délai dépassé).<br>Réessayez plus tard ou contactez l’administrateur.';
+    f.querySelector('input[type=password]').value = '';
+  });
+});
+</script>
+</head>
+<body>
+<!-- шапка -->
+<div class="topbar"><div class="wrap">
+  <div><span>📞 <a href="tel:+23674186305">+236 74 18 63 05</a></span><span>✉ <a href="mailto:sahelagrologistique@gmail.com">sahelagrologistique@gmail.com</a></span><span>🕗 Lun – Sam : 7h30 – 17h30</span></div>
+  <div class="lang"><b>FR</b> · <a href="../en/index.html">EN</a></div>
+</div></div>
+<header class="site"><div class="wrap">
+  <a class="logo" href="../index.html"><img src="../assets/img/logo.svg" alt="Sahel Agro Logistique"><span><strong>SAHEL AGRO<br>LOGISTIQUE</strong><small>Transport · Stockage · Distribution</small></span></a>
+  <button class="burger" aria-label="Menu">☰</button>
+  <nav class="menu"><a href="../index.html">Accueil</a><a href="../services.html">Nos services</a><a href="../flotte.html">Flotte et entrepôts</a><a href="../recrutement.html">Recrutement</a><a href="../contact.html">Contact</a></nav>
+</div></header>
+
+<div class="entete-page"><div class="wrap"><h1>Espace partenaires</h1><div class="fil"><a href="../index.html">Accueil</a> › Espace partenaires</div></div></div>
+<section class="creme"><div class="wrap">
+  <!-- вход: учётные записи как на рабочих ПК, по вопросам доступа — Д. Волков -->
+  <form class="connexion" id="form-connexion" autocomplete="off">
+    <h2 style="margin:0 0 4px;color:#1d5b34">Suivi des expéditions</h2>
+    <p style="margin:0;color:#5d665f;font-size:14px">Accès réservé aux partenaires et au personnel autorisé.</p>
+    <label for="id">Identifiant</label><input id="id" type="text" required>
+    <label for="mdp">Mot de passe</label><input id="mdp" type="password" required>
+    <button class="btn" type="submit">Se connecter</button>
+    <div id="msg" class="message"></div>
+    <p style="font-size:13px;color:#5d665f;margin:18px 0 0">Identifiant oublié ? Contactez votre interlocuteur habituel.</p>
+  </form>
+</div></section>
+<!-- подвал -->
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <h4>Sahel Agro Logistique SARL</h4>
+      <p>Société de droit centrafricain spécialisée dans le transport, le stockage et la distribution d’intrants et de matériel agricoles en République centrafricaine et dans la zone CEMAC.</p>
+      <p>RCCM : CA/BG/2024B573<br>NIF : М 418273 N002</p>
+    </div>
+    <div>
+      <h4>Liens utiles</h4>
+      <ul><li><a href="../index.html">Accueil</a></li><li><a href="../services.html">Nos services</a></li><li><a href="../flotte.html">Flotte et entrepôts</a></li><li><a href="../recrutement.html">Recrutement</a></li><li><a href="../contact.html">Contact</a></li></ul>
+    </div>
+    <div>
+      <h4>Clients</h4>
+      <ul><li><a href="../contact.html">Demander un devis</a></li><li><a href="../services.html#tarifs">Tarifs indicatifs</a></li><li><a href="../docs/Presentation_Sahel_Agro_Logistique.pdf">Présentation de la société (PDF)</a></li><li><a href="../espace-partenaires/">Espace partenaires</a></li><li><a href="../mentions-legales.html">Mentions légales</a></li></ul>
+    </div>
+    <div>
+      <h4>Nous trouver</h4>
+      <p>Avenue des Manguiers, Bangui<br>République centrafricaine</p>
+      <p>Tél. : +236 74 18 63 05<br>sahelagrologistique@gmail.com</p>
+    </div>
+  </div>
+  <div class="wrap bas">
+    <span>© <span id="annee">2026</span> Sahel Agro Logistique SARL · Tous droits réservés</span>
+  </div>
+</footer>
+<script src="../assets/js/main.js?v=2.3"></script>
+</body>
+</html>
